@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../mcp_dart_server/lib"
+		}
+	],
+	"settings": {}
+}
